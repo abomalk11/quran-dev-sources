@@ -1,0 +1,28 @@
+# Exact copies removed (نسخ طبق الأصل) — original kept
+
+Rule: when one entry is a byte-for-byte or same-edition copy of another, keep the original/owner and drop the copy. Different works on the same topic (another translator, another edition, another reciter) are NOT copies; they are all kept as options.
+
+| Removed copy | From | Kept original | Why |
+|---|---|---|---|
+| quran.com (directory id 68, RATQ) | quran.tech | Directory 744: quran.com-frontend-next | Same GitHub repo (quran/quran.com-frontend-next) listed twice |
+| QuranEnc (directory id 52, RATQ) | quran.tech | QuranEnc entries | Portal listing of quranenc.com; every QuranEnc translation/tafsir is already listed individually with its API endpoint |
+| Al-Mukhtasar fi Tafsir Al-Quran (7th ed.) (directory id 652, Al Borhan Charity for Sunnah & Quran Services – Surah App) | quran.tech | Fanar asset 183: Al Mokhtasar - Seventh Edition | Same book and edition (Al-Mukhtasar 7th ed., Tafsir Center). Fanar copy comes from the owner Dar Al-Mukhtasar with a stated licence |
+| Surah Objectives (from Al-Mukhtasar) (directory id 650, Al Borhan Charity for Sunnah & Quran Services – Surah App) | quran.tech | Fanar asset 184: Objectives of the Surahs from Al-Mukhtasar | Same data (surah objectives from Al-Mukhtasar). Original owner: Dar Al-Mukhtasar |
+| Tafsir Al-Sa'di (Dar Ibn al-Jawzi ed.) (directory id 651, Al Borhan Charity for Sunnah & Quran Services – Surah App) | quran.tech | Fanar asset 6: Tafsir Alsa'adi | Same edition (Al-Sa'di, Dar Ibn al-Jawzi). Fanar copy is published by Tafsir Center with a stated licence |
+| Unicode Uthmanic Font for Developers (Hafs Narration) for Smart Devices (Fanar asset 137) | cms.itqan.dev | Directory 615: KFGQPC Qira'at Fonts | KFGQPC Unicode Uthmanic font for developers; original download is the King Fahd Complex font/developer page |
+| Unicode Uthmanic Font for Developers (Hafs Narration) (Fanar asset 138) | cms.itqan.dev | Directory 615: KFGQPC Qira'at Fonts | KFGQPC Unicode Uthmanic font for developers; original download is the King Fahd Complex font/developer page |
+| Unicode Uthmanic Font for Developers (Warsh Narration) (Fanar asset 139) | cms.itqan.dev | Directory 615: KFGQPC Qira'at Fonts | KFGQPC Unicode Uthmanic font for developers; original download is the King Fahd Complex font/developer page |
+| Unicode Uthmanic Font for Developers (Shubah Narration) (Fanar asset 140) | cms.itqan.dev | Directory 615: KFGQPC Qira'at Fonts | KFGQPC Unicode Uthmanic font for developers; original download is the King Fahd Complex font/developer page |
+| Unicode Uthmanic Font for Developers (Qaloun Narration) (Fanar asset 141) | cms.itqan.dev | Directory 615: KFGQPC Qira'at Fonts | KFGQPC Unicode Uthmanic font for developers; original download is the King Fahd Complex font/developer page |
+| Unicode Uthmanic Font for Developers (Duri Narration) (Fanar asset 142) | cms.itqan.dev | Directory 615: KFGQPC Qira'at Fonts | KFGQPC Unicode Uthmanic font for developers; original download is the King Fahd Complex font/developer page |
+| Unicode Uthmanic Font for Developers (Susi Narration) (Fanar asset 143) | cms.itqan.dev | Directory 615: KFGQPC Qira'at Fonts | KFGQPC Unicode Uthmanic font for developers; original download is the King Fahd Complex font/developer page |
+| Madinah Noble Quran for Printing Works according to the Narration of Hafs from 'Asim 1421 AH (Fanar asset 147) | cms.itqan.dev | Directory 616: Madinah Mushaf Digital (vector print files) | KFGQPC Madinah Mushaf vector print files; original is dm.qurancomplex.gov.sa |
+| Madinah Noble Quran for Printing Works according to the Narration of Hafs from 'Asim 1441 AH (Fanar asset 148) | cms.itqan.dev | Directory 616: Madinah Mushaf Digital (vector print files) | KFGQPC Madinah Mushaf vector print files; original is dm.qurancomplex.gov.sa |
+| Madinah Noble Quran for Printing Works according to the Narration of Shu'bah from 'Asim (Fanar asset 149) | cms.itqan.dev | Directory 616: Madinah Mushaf Digital (vector print files) | KFGQPC Madinah Mushaf vector print files; original is dm.qurancomplex.gov.sa |
+| Madinah Noble Quran for Printing Works according to the Narration of Warsh from Nafi' (Fanar asset 150) | cms.itqan.dev | Directory 616: Madinah Mushaf Digital (vector print files) | KFGQPC Madinah Mushaf vector print files; original is dm.qurancomplex.gov.sa |
+| Madinah Noble Quran for Printing Works according to the Narration of Qalun from Nafi' (Fanar asset 151) | cms.itqan.dev | Directory 616: Madinah Mushaf Digital (vector print files) | KFGQPC Madinah Mushaf vector print files; original is dm.qurancomplex.gov.sa |
+| Madinah Noble Quran for Printing Works according to the Narration of Al-Duri from Abi 'Amr (Fanar asset 152) | cms.itqan.dev | Directory 616: Madinah Mushaf Digital (vector print files) | KFGQPC Madinah Mushaf vector print files; original is dm.qurancomplex.gov.sa |
+
+Note: the Fanar copies of KFGQPC fonts and mushaf files are an official mirror with a clear CC BY-NC-ND licence and an API; use them if the King Fahd Complex site is down (it was being rebuilt in Dec 2026 and `qurancomplex.gov.sa/quran-dev/` returned "page not found").
+
+Unclear pairs kept as separate options (not proven identical): Tafsir Ibn Kathir (Surah App: al-Huwayni tahqiq, abridged by Hikmat Bashir) vs Ibn Kathir (Tafsir Center, Dar Ibn al-Jawzi); Al-Baghawi (Quran.com) vs Al-Baghawi (Tafsir Center); Al-Sa'di (QuranEnc) vs Al-Sa'di (Tafsir Center); Ahmad Al-Tawil tajweed per ayah (Surah App) vs Tajweed rulings per word (Dar Al-Qiblatayn).
