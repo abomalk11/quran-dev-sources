@@ -7,7 +7,7 @@
 هذي **مهارة (Skill)** لوكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCodex وGemini وغيرها. لما تبي تسوي تطبيق أو موقع قرآني، تعطي الوكيل هذي المهارة، وهو يختار لك مصادر رسمية وموثوقة بدل ما يخترع أو ينسخ من مصادر مجهولة.
 
 ### وش فيها؟
-- **٣٤٩ مصدر**.
+- **٣٤٩ مصدر موثوق ورسمي**.
 - كل مصدر معه رابطه، وواجهته البرمجية (API)، وترخيصه، وطريقة استخدامه.
 - إذا فيه أكثر من جهة تقدم نفس الشي، مثل ترجمتين لنفس اللغة أو تفسير من ناشرين، تلقاها كلها وتختار اللي يناسبك.
 - دليل اختيار يسألك أول: وش المنصة؟ وش الرواية؟ تبي تلاوات؟ تجاري ولا وقفي؟ وبعدها يرشح لك المصادر.
@@ -31,7 +31,7 @@
 An **agent skill** for AI coding agents (Claude Code, Codex, Gemini CLI, Hermes, Cursor and others). Give it to your agent when building a Quran app or website. The agent then picks official, trusted sources and doesn't invent Quran text or pull it from unknown places.
 
 ### What's inside
-- **349 sources.**
+- **349 trusted, official sources.**
 - **Details for every source:** link, API, licence and how to access it.
 - **Alternatives kept.** When several providers offer the same thing (two Urdu translations, Ibn Kathir from two publishers), all are listed so you can choose.
 - **Decision guide.** The agent asks first about platform, riwayah, display, audio, extras and commercial or free use, then recommends sources.
@@ -80,7 +80,6 @@ claude mcp add --transport http itqan https://community.itqan.dev/api/mcp
 | `references/fanar-cms-catalog.md` | 98 Fanar assets (recitations with API ids, tafsir, mushaf) |
 | `references/qud.md` | QUD projects and APIs |
 | `references/itqan-community-mcp.md` | Connecting and using the community MCP |
-| `references/duplicates.md` | Removed copies and where the original is |
 | `data/catalog-2026-12-07.json` | Everything above, machine-readable |
 | `scripts/refresh_catalog.py` | Pull the live catalogs again (Python stdlib only) |
 

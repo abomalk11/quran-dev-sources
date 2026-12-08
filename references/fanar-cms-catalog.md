@@ -1,4 +1,4 @@
-# Fanar / Itqan CMS catalog (cms.itqan.dev) — deduplicated
+# Fanar / Itqan CMS catalog (cms.itqan.dev)
 
 Itqan's publisher platform: content uploaded by (or for) the owning publisher, each asset with an explicit licence.
 - Browse & request: https://cms.itqan.dev/gallery (sign in; some assets need an approved access request)
@@ -7,7 +7,7 @@ Itqan's publisher platform: content uploaded by (or for) the owning publisher, e
 - Useful endpoints: `/reciters/`, `/recitations/`, `/recitations/{id}/` tracks with ayah timings, `/recitations/{id}/ayah/2:255/` (single-ayah clip), `/recitations/{id}/{surah}/range/?from=1&to=5` (one clip + `ayahs_timings` offsets), `/riwayahs/`, ayah text for tafsirs/translations, `Accept-Language: ar` for Arabic values. Page size max 1000.
 - Licence on almost everything: **CC BY-NC-ND** (attribute, non-commercial, no derivatives). Tafsir Center & IslamHouse items: **CC BY-ND** (commercial OK, no derivatives). Read each asset before shipping.
 
-Snapshot: 111 open-access assets, 13 removed as copies of KFGQPC originals (see duplicates.md) → 98 listed.
+Snapshot 2026-12-07: 98 assets.
 
 ## Recitations (تلاوات) — 77
 

@@ -1,7 +1,7 @@
-# Quran Tech Directory catalog (beta.quran.tech) — deduplicated
+# Quran Tech Directory catalog (beta.quran.tech)
 
 Source: https://beta.quran.tech (Itqan). Live API: `https://quran-tech-beta-api.itqan.dev/api/resources?limit=100&page=1&depth=1&where[status][equals]=published`
-Snapshot: 256 published entries, 5 removed as exact copies (see duplicates.md) → 251 listed here.
+Snapshot 2026-12-07: 251 entries.
 Entries from different publishers that cover the same thing (e.g. two Urdu translations, two Ibn Kathir editions) are ALL kept: pick by licence, access and fit.
 
 Fields: publisher · licence · auth · access links. `verified_on` = date Itqan checked the entry.

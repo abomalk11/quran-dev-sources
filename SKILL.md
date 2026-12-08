@@ -13,7 +13,7 @@ Trusted, official sources for anyone building a Quran app or website: text, mush
 
 Plus the **Itqan Community MCP** (https://community.itqan.dev/api/mcp) for real builders' experience on any decision.
 
-Snapshot: 2026-12-07. 367 catalog entries checked; 18 exact copies removed (original kept); 349 kept. Same-purpose items from different providers are all kept so the builder can choose.
+Snapshot: 2026-12-07. 349 trusted, official sources. Same-purpose items from different providers are all kept so the builder can choose.
 
 ## How to use this skill
 
@@ -23,7 +23,6 @@ Snapshot: 2026-12-07. 367 catalog entries checked; 18 exact copies removed (orig
    - `references/directory-catalog.md` — 251 directory entries by type; translations grouped by language.
    - `references/fanar-cms-catalog.md` — 98 publisher assets (recitations with API ids, tafsirs, mushafs) + Fanar API usage.
    - `references/qud.md` — QUD projects and APIs.
-   - `references/duplicates.md` — which copies were dropped and where the original is.
    - `data/catalog-2026-12-07.json` — the same, machine-readable.
 4. Before a technical choice, search the Itqan MCP (`references/itqan-community-mcp.md`) for people who already did it, and cite thread + author + date + permalink.
 5. Catalogs change weekly. For anything you ship, re-check the live entry: `python3 scripts/refresh_catalog.py /tmp/qsrc` (stdlib only), or open the source page.
