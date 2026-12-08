@@ -7,7 +7,7 @@
 هذي **مهارة (Skill)** لوكلاء البرمجة بالذكاء الاصطناعي مثل Claude Code وCodex وGemini وغيرها. لما تبي تسوي تطبيق أو موقع قرآني، تعطي الوكيل هذي المهارة، وهو يختار لك مصادر رسمية وموثوقة بدل ما يخترع أو ينسخ من مصادر مجهولة.
 
 ### وش فيها؟
-- **٣٤٩ مصدر** بعد حذف ١٨ نسخة مكررة طبق الأصل وإبقاء الأصل.
+- **٣٤٩ مصدر**.
 - كل مصدر معه رابطه، وواجهته البرمجية (API)، وترخيصه، وطريقة استخدامه.
 - إذا فيه أكثر من جهة تقدم نفس الشي، مثل ترجمتين لنفس اللغة أو تفسير من ناشرين، تلقاها كلها وتختار اللي يناسبك.
 - دليل اختيار يسألك أول: وش المنصة؟ وش الرواية؟ تبي تلاوات؟ تجاري ولا وقفي؟ وبعدها يرشح لك المصادر.
@@ -31,7 +31,7 @@
 An **agent skill** for AI coding agents (Claude Code, Codex, Gemini CLI, Hermes, Cursor and others). Give it to your agent when building a Quran app or website. The agent then picks official, trusted sources and doesn't invent Quran text or pull it from unknown places.
 
 ### What's inside
-- **349 sources.** 18 exact copies were removed and the original kept. See `references/duplicates.md`.
+- **349 sources.**
 - **Details for every source:** link, API, licence and how to access it.
 - **Alternatives kept.** When several providers offer the same thing (two Urdu translations, Ibn Kathir from two publishers), all are listed so you can choose.
 - **Decision guide.** The agent asks first about platform, riwayah, display, audio, extras and commercial or free use, then recommends sources.
