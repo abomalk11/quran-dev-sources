@@ -17,7 +17,7 @@ Snapshot: 2026-12-07. 349 trusted, official sources. Same-purpose items from dif
 
 ## How to use this skill
 
-1. **Grill the user before choosing anything** (`references/grill.md`). Rounds of numbered questions, each with your recommended answer and a one-line why, starting from `references/decision-guide.md` §0 (platform, riwayah, display, audio, extras, commercial or free, online/offline). Keep going until nothing is assumed, then send the agreed plan and wait for a yes. Don't guess the riwayah or the licence situation.
+1. Ask the user the questions in `references/decision-guide.md` §0 (platform, riwayah, display style, audio, extras, commercial or free, online/offline). Don't guess the riwayah or the licence situation.
 2. Pick sources from `references/decision-guide.md` by need. Offer the alternatives where there are several; say why one fits better (licence, access, platform).
 3. Get exact links, endpoints, licences from:
    - `references/directory-catalog.md` — 251 directory entries by type; translations grouped by language.

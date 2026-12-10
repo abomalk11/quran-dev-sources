@@ -2,7 +2,7 @@
 
 Every option below is from the three trusted sources (Quran Tech Directory, Itqan Fanar CMS, QUD) unless marked. Where several providers do the same job, all are listed so the builder chooses. Details and links: directory-catalog.md, fanar-cms-catalog.md, qud.md.
 
-## 0. First questions to ask the user (round 1 of the grill — see grill.md)
+## 0. First questions to ask the user
 1. Platform: web, iOS, Android, Flutter, React Native, backend/research?
 2. Riwayah: Hafs only, or Warsh/Qalun/others? (Changes text, fonts, ayah numbering, audio.)
 3. Display: live text, exact printed Madinah pages, or page images?

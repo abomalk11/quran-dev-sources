@@ -10,7 +10,6 @@
 - **٣٤٩ مصدر موثوق ورسمي**.
 - كل مصدر معه رابطه، وواجهته البرمجية (API)، وترخيصه، وطريقة استخدامه.
 - إذا فيه أكثر من جهة تقدم نفس الشي، مثل ترجمتين لنفس اللغة أو تفسير من ناشرين، تلقاها كلها وتختار اللي يناسبك.
-- يستجوبك قبل ما يبدأ (Grill me): أسئلة على جولات، مع كل سؤال اقتراحه وسببه، لين ما يبقى شي مفترض.
 - دليل اختيار يسألك أول: وش المنصة؟ وش الرواية؟ تبي تلاوات؟ تجاري ولا وقفي؟ وبعدها يرشح لك المصادر.
 - قواعد ملزمة: لا يكتب الذكاء الاصطناعي نص القرآن من عنده أبد، ويتأكد من الترخيص، ويذكر المصادر داخل التطبيق.
 
@@ -35,7 +34,6 @@ An **agent skill** for AI coding agents (Claude Code, Codex, Gemini CLI, Hermes,
 - **349 trusted, official sources.**
 - **Details for every source:** link, API, licence and how to access it.
 - **Alternatives kept.** When several providers offer the same thing (two Urdu translations, Ibn Kathir from two publishers), all are listed so you can choose.
-- **Grill first.** Before choosing anything, the agent asks rounds of numbered questions, each with its recommendation and why, until nothing is assumed. Then it sends the agreed plan and waits for your yes.
 - **Decision guide.** The agent asks first about platform, riwayah, display, audio, extras and commercial or free use, then recommends sources.
 - **Hard rules:**
   - Never let an AI write or "fix" Quran text.
@@ -77,7 +75,6 @@ claude mcp add --transport http itqan https://community.itqan.dev/api/mcp
 | File | What it is |
 |---|---|
 | `SKILL.md` | Entry point: workflow and hard rules |
-| `references/grill.md` | Grill the user with questions before choosing sources |
 | `references/decision-guide.md` | What to ask, what to pick, licence checklist |
 | `references/directory-catalog.md` | 251 Quran Tech Directory entries by type |
 | `references/fanar-cms-catalog.md` | 98 Fanar assets (recitations with API ids, tafsir, mushaf) |
